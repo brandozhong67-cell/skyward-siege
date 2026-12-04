@@ -2,6 +2,7 @@
 A little lane defense game. Build a team of skyward defenders and protect the beacon from waves of cloud enemies.
 ## Play online
 - [Play the GitHub Pages version](https://brandozhong67-cell.github.io/skyward-siege/skyward-siege.html)
+- [Play on Netlify](https://skywardsiege.netlify.app/)
 ## Download a local copy
 Download the [standalone HTML game](https://github.com/brandozhong67-cell/skyward-siege/raw/refs/heads/main/skyward-siege.html) and open it in a browser. A local copy is a snapshot and does not update itself. Download the latest file again whenever an update is released.
 ## Goal and basic rules
@@ -36,11 +37,6 @@ Click a placed defender to upgrade it, choose its targeting priority (**First**,
 - **Frostfall Pass** — icy switchback route
 ## Language options
 Choose from 27 languages in the header: English, Spanish, French, Simplified Chinese (简体中文), German, Portuguese, Japanese, Arabic, Bengali, Hindi, Indonesian, Italian, Korean, Russian, Turkish, Urdu, Vietnamese, Thai, Dutch, Polish, Persian, Malay, Tamil, Telugu, Ukrainian, Filipino, and Swahili.
-
 On desktop Chrome versions that support [Chrome's built-in Translator API](https://developer.chrome.com/docs/ai/translator-api), selecting a language translates the visible game interface, including dynamically updated controls and canvas labels. Chrome downloads the on-device language model the first time it is needed. The language picker keeps language names in their native form, and the game title stays unchanged. Chrome's built-in translator does not work on mobile; browsers without the API use the game's included translations, so some text may remain in English. Urdu, Persian, Malay, Filipino, and Swahili currently rely on the included translations and may also show English text.
 ## Power-ups, sound, and music
 Power-ups cost coins. Some are one-use effects, such as a repair, coin cache, freeze, or blast. Others last for several waves and improve range, damage, firing speed, protection, or repairs. Some unlock only after reaching a later wave. Their costs and effects are listed in the game. Use the **Sound** and **Music** buttons in the Incoming panel to toggle synthesized sound effects and background music. Both start off so the game is quiet until you turn them on.
-## Save and load
-Use **Save** between waves to store a checkpoint in this browser. The game also saves checkpoints after cleared waves and when you place, upgrade, or sell defenders. Choose **Load** to restore your latest saved wave, map, currency, defenders, and upgrades. Saves are stored locally in the browser and do not transfer to another device or browser.
-## Auto-start waves
-Turn on **Auto-start waves** in the Incoming panel to begin the next wave automatically after a 3-second countdown when the current wave is cleared. Turn auto-start off whenever you want to begin waves manually.
